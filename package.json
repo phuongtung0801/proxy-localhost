@@ -1,0 +1,20 @@
+{
+  "name": "simple-nodejs-https-proxy",
+  "version": "1.0.0",
+  "description": "Simple HTTPS proxy server for Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "selfsigned": "^3.0.1"
+  },
+  "keywords": [
+    "proxy",
+    "https",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
